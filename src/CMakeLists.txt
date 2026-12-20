@@ -23,7 +23,7 @@ include(FetchContent)
 find_package(OpenMP REQUIRED COMPONENTS Fortran)
 find_package(fstats 2.0 QUIET)
 find_package(collections 1.2 QUIET)
-find_package(diffeq 3.5 QUIET)
+find_package(diffeq 3.6 QUIET)
 find_package(linalg 4.1 QUIET)
 
 if (NOT linalg_FOUND)
